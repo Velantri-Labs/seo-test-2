@@ -3,4 +3,4 @@ Disallow: /faq
 Disallow: /images/
 Allow: /
 
-Sitemap: https://seo-test-2.vercel.app/sitemap.xml
+Sitemap: https://seo-test-2-two.vercel.app/sitemap.xml

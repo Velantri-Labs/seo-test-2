@@ -3,16 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hiking Blog: Gear, Skills &amp; Trail Safety Tips | TrailNest</title>
-  <meta name="description" content="Practical hiking advice from the TrailNest team: beginner checklists, cold-weather layering, Leave No Trace and hiking with dogs.">
-  <link rel="canonical" href="https://seo-test-2.vercel.app/blog">
+  <title>Hiking Blog: Skills, Gear and Trail Safety Advice | TrailNest</title>
+  <meta name="description" content="Practical hiking advice from the TrailNest team: beginner checklists, layering, navigation, trail first aid, snacks, training and Leave No Trace ethics.">
+  <link rel="canonical" href="https://seo-test-2-two.vercel.app/blog">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="TrailNest Hiking Blog">
-  <meta property="og:description" content="Gear, skills and trail safety tips from experienced hikers.">
-  <meta property="og:url" content="https://seo-test-2.vercel.app/blog">
-  <meta property="og:image" content="https://seo-test-2.vercel.app/images/beginner-checklist.svg">
+  <meta property="og:title" content="The TrailNest Hiking Blog">
+  <meta property="og:description" content="Field-tested advice on hiking skills, gear, safety, navigation, nutrition, fitness and trail ethics from the independent TrailNest team.">
+  <meta property="og:url" content="https://seo-test-2-two.vercel.app/blog">
+  <meta property="og:image" content="https://seo-test-2-two.vercel.app/images/photos/hero-mountain-trail.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": "https://seo-test-2-two.vercel.app/blog#blog",
+        "name": "The TrailNest Blog",
+        "url": "https://seo-test-2-two.vercel.app/blog",
+        "description": "Practical hiking advice on skills, gear, safety, navigation, nutrition, fitness and trail ethics.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "TrailNest",
+          "url": "https://seo-test-2-two.vercel.app/",
+          "logo": { "@type": "ImageObject", "url": "https://seo-test-2-two.vercel.app/images/logo.svg" }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://seo-test-2-two.vercel.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://seo-test-2-two.vercel.app/blog" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <header class="site-header">
@@ -22,68 +50,236 @@
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/trails">Trail Guides</a></li>
+        <li><a href="/regions">Regions</a></li>
         <li><a href="/blog" aria-current="page">Blog</a></li>
+        <li><a href="/gear">Gear</a></li>
         <li><a href="/about">About</a></li>
-        <li><a href="/faq">FAQ</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
-
-<div class="page-header">
+<div class="page-header with-photo" style="background-image:url('/images/photos/hero-mountain-trail.jpg')">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
     <h1>The TrailNest Blog</h1>
-    <p>Skills, gear and safety advice for hikers of every level.</p>
+    <p>Honest, field-tested advice on hiking skills, gear, safety, navigation, food, fitness and trail ethics. Written by hikers who still pay for their own boots.</p>
   </div>
 </div>
-
 <main>
   <div class="container">
-    <div class="grid">
-      <article class="card">
-        <img src="/images/beginner-checklist.svg" alt="Green hills and a trail winding toward the mountains" width="1200" height="675">
-        <div class="card-body">
-          <p class="meta">Skills &middot; 9 min read</p>
-          <h2><a href="/blog/beginner-hiking-checklist">The Beginner Hiking Checklist: What to Bring on Your First Day Hike</a></h2>
-          <p>Everything you need for your first hike, and the things you can safely leave at home.</p>
+
+    <section aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Advice from the trail, not the marketing department</h2>
+      <p>TrailNest started in Boulder in 2014 as a shared notebook between two friends who were tired of gear reviews that read like press releases. A decade on, the blog is still written the same way: every article is drafted by someone who has done the thing they are writing about, checked by a second team member, and updated when we learn something new. We have never been sponsored and we do not accept free gear, so when we recommend a technique or a type of kit, it is because it has worked for us on real trails in real weather.</p>
+      <p>The posts below are grouped by topic. If you are brand new to hiking, the <a href="#start-here">Start here reading path</a> walks you through the five articles we would hand a friend before their first trip. If you already know your way around a trailhead, jump straight to the category that matches your next challenge, whether that is a colder season, a longer route or a four-legged hiking partner.</p>
+      <div class="stats">
+        <div class="stat"><strong>12</strong> in-depth guides</div>
+        <div class="stat"><strong>7</strong> topic categories</div>
+        <div class="stat"><strong>6</strong> contributing hikers</div>
+        <div class="stat"><strong>2014</strong> writing since</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured post</h2>
+      <div class="split">
+        <img src="/images/photos/forest-trail.jpg" alt="Rocky forest trail winding through yellow autumn birches" width="1280" height="853">
+        <div>
+          <p class="meta"><span class="tag">Skills</span> By Maya Okafor &middot; Updated October 2, 2026 &middot; 9 min read</p>
+          <h3><a href="/blog/beginner-hiking-checklist">The Beginner Hiking Checklist: What to Bring on Your First Day Hike</a></h3>
+          <p>Our most-read guide, rewritten this autumn. Maya walks through the ten essentials item by item, explains what to wear when the forecast is uncertain, how much water and food to carry for a half-day or full-day walk, and, just as importantly, the heavy extras that new hikers can safely leave in the car.</p>
+          <p><a class="btn" href="/blog/beginner-hiking-checklist">Read the checklist</a></p>
         </div>
-      </article>
-      <article class="card">
-        <img src="/images/cold-weather-layering.svg" alt="Snow falling over pale blue winter mountains" width="1200" height="675">
-        <div class="card-body">
-          <p class="meta">Gear &middot; 7 min read</p>
-          <h2><a href="/blog/layering-for-cold-weather">Layering for Cold-Weather Hikes</a></h2>
-          <p>How base, mid and shell layers work together to keep you warm and dry.</p>
-        </div>
-      </article>
-      <article class="card">
-        <img src="/images/leave-no-trace.svg" alt="Untouched green valley with a narrow footpath" width="1200" height="675">
-        <div class="card-body">
-          <p class="meta">Ethics &middot; 8 min read</p>
-          <h2><a href="/blog/leave-no-trace-principles">The 7 Leave No Trace Principles, Explained</a></h2>
-          <p>A practical explanation of each principle and how to apply it on busy trails.</p>
-        </div>
-      </article>
-      <article class="card">
-        <img src="/images/hiking-with-dogs.svg" alt="Warm evening light over rolling brown hills" width="1200" height="675">
-        <div class="card-body">
-          <p class="meta">Skills &middot; 6 min read</p>
-          <h2><a href="/blog/post4">Hiking With Dogs</a></h2>
-          <p>Water, paw care, leash etiquette and choosing dog-friendly trails.</p>
-        </div>
-      </article>
+      </div>
+    </section>
+
+    <section id="start-here" aria-labelledby="start-heading">
+      <h2 id="start-heading">Start here: a reading path for new hikers</h2>
+      <p>New to the trail? Read these five posts in order. Together they take about 45 minutes and cover everything we wish we had known before our own first hikes.</p>
+      <div class="timeline">
+        <div><strong>1. Pack the right things</strong> Begin with <a href="/blog/beginner-hiking-checklist">the beginner hiking checklist</a> so you know what belongs in a day pack.</div>
+        <div><strong>2. Know where you are</strong> Learn contour lines and grid references with <a href="/blog/how-to-read-a-topographic-map">how to read a topographic map</a>.</div>
+        <div><strong>3. Handle small problems</strong> Blisters, sprains and stings are covered in <a href="/blog/trail-first-aid-basics">trail first aid basics</a>.</div>
+        <div><strong>4. Fuel properly</strong> Keep your energy steady with <a href="/blog/best-hiking-snacks">the best hiking snacks</a>.</div>
+        <div><strong>5. Protect the places you love</strong> Finish with <a href="/blog/leave-no-trace-principles">the seven Leave No Trace principles</a>.</div>
+      </div>
+      <p>Once you have the basics, pick an Easy-rated route from our <a href="/trails">trail guides</a>, such as the <a href="/trails/cascade-falls">Cascade Falls Trail</a> or the <a href="/trails/aspen-meadow-loop">Aspen Meadow Loop</a>, and put it all into practice.</p>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <p>The practical know-how that turns a walk in the woods into a confident day out: what to carry, how to share the trail with a dog, and how to come home with photos worth printing.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/forest-trail.jpg" alt="Autumn birch forest along a rocky hiking trail" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Skills &middot; Maya Okafor &middot; 9 min read</p>
+            <h3><a href="/blog/beginner-hiking-checklist">The Beginner Hiking Checklist</a></h3>
+            <p>The ten essentials, what to wear, food and water, and what you can leave at home.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/dog-hiking.jpg" alt="Tan dog in a harness standing on a rocky summit" width="1280" height="960" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Skills &middot; Tom Lindqvist &middot; 10 min read</p>
+            <h3><a href="/blog/post4">Hiking With Dogs</a></h3>
+            <p>Fitness, water, paw care, leash etiquette and choosing trails your dog will love.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/camera-landscape.jpg" alt="Alpine pasture with wooden chalets beneath a rocky peak" width="1280" height="851" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Skills &middot; Tom Lindqvist &middot; 9 min read</p>
+            <h3><a href="/blog/landscape-photography-for-hikers">Landscape Photography for Hikers</a></h3>
+            <p>Light, composition and lightweight kit for better photos without slowing the group down.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="gear-heading">
+      <h2 id="gear-heading">Gear</h2>
+      <p>No affiliate links, no freebies. Just how to choose and use the clothing and footwear that matter most. For season-by-season essentials, see our <a href="/gear">gear guide</a>.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/winter-hiker.jpg" alt="Snowshoers on a snowy forest trail with low sun" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Gear &middot; Daniel Reyes &middot; 9 min read</p>
+            <h3><a href="/blog/layering-for-cold-weather">Layering for Cold-Weather Hikes</a></h3>
+            <p>How base, mid and shell layers work together, and how to adjust them on the move.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/hiking-boots.jpg" alt="Blue mid-height hiking boot" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Gear &middot; Daniel Reyes &middot; 8 min read</p>
+            <h3><a href="/blog/choosing-hiking-boots">How to Choose Hiking Boots That Actually Fit</a></h3>
+            <p>Sizing, lacing, break-in and when trail runners beat boots.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="safety-heading">
+      <h2 id="safety-heading">Safety</h2>
+      <p>Most trail emergencies start as small, fixable problems. These guides help you spot them early and respond calmly.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/first-aid-kit.jpg" alt="Red first aid pouch with bandages laid out" width="1280" height="718" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Safety &middot; Priya Natarajan &middot; 10 min read</p>
+            <h3><a href="/blog/trail-first-aid-basics">Trail First Aid Basics Every Hiker Should Know</a></h3>
+            <p>Blisters, sprains, bleeding and when to call for help, from a Wilderness First Responder.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/heat-desert-hike.jpg" alt="Faint path across a hazy high desert plain" width="1280" height="850" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Safety &middot; Sam Whitfield &middot; 8 min read</p>
+            <h3><a href="/blog/hiking-in-hot-weather">Hiking in Hot Weather: Heat Safety on the Trail</a></h3>
+            <p>Timing, hydration, electrolytes and the early signs of heat illness.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/solo-hiker.jpg" alt="Lone hiker crossing red sandstone desert" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Safety &middot; Aiko Tanaka &middot; 9 min read</p>
+            <h3><a href="/blog/solo-hiking-safety">Solo Hiking Safety: Planning, Navigation and Mindset</a></h3>
+            <p>Trip plans, check-in times and decision-making when there is no one to ask.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="nav-heading">
+      <h2 id="nav-heading">Navigation</h2>
+      <p>Phones are brilliant until the battery dies. Learn the map-and-compass skills that never need charging.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/topographic-map.jpg" alt="Hand holding a baseplate compass over a topographic map" width="1280" height="852" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Navigation &middot; Aiko Tanaka &middot; 10 min read</p>
+            <h3><a href="/blog/how-to-read-a-topographic-map">How to Read a Topographic Map</a></h3>
+            <p>Contours, scale, grid references and how to match the map to the land around you.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="nutrition-heading">
+      <h2 id="nutrition-heading">Nutrition</h2>
+      <p>What to eat, when to eat it and how to avoid the mid-afternoon slump on longer days.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/trail-snacks.jpg" alt="Pile of trail mix with nuts, raisins and sweets" width="1280" height="864" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Nutrition &middot; Maya Okafor &middot; 7 min read</p>
+            <h3><a href="/blog/best-hiking-snacks">The Best Hiking Snacks for Steady Energy</a></h3>
+            <p>Salty, sweet and savoury options that survive a squashed pack.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="fitness-heading">
+      <h2 id="fitness-heading">Fitness</h2>
+      <p>Build the legs, lungs and habits for longer distances and bigger climbs without getting injured on the way.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/trail-running.jpg" alt="Runner on a rocky trail through spruce forest" width="1280" height="854" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Fitness &middot; Sam Whitfield &middot; 11 min read</p>
+            <h3><a href="/blog/training-for-a-long-hike">How to Train for a Long Hike</a></h3>
+            <p>A twelve-week plan for building endurance, strength and downhill resilience.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="ethics-heading">
+      <h2 id="ethics-heading">Ethics</h2>
+      <p>Trails are shared spaces. These principles keep them open, wild and pleasant for everyone. Want to give something back? Join one of our <a href="/events">volunteer trail days</a>.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/leave-no-trace-trail.jpg" alt="Wooden trail junction signs in a conifer forest" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <p class="meta">Ethics &middot; Priya Natarajan &middot; 9 min read</p>
+            <h3><a href="/blog/leave-no-trace-principles">The 7 Leave No Trace Principles, Explained</a></h3>
+            <p>Each principle in plain language, with real examples from busy trails.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="band dark">
+    <div class="container">
+      <h2>Get one useful hiking email a month</h2>
+      <p>New guides, seasonal trail conditions and the occasional story from the field. No adverts, no gear deals, unsubscribe any time. Read our <a href="/privacy-policy">privacy policy</a> to see how we handle your address.</p>
+      <form class="newsletter" action="#" method="post">
+        <label for="newsletter-email">Email address</label>
+        <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button type="submit">Subscribe</button>
+      </form>
     </div>
   </div>
-</main>
 
+  <div class="container">
+    <section aria-labelledby="write-heading">
+      <h2 id="write-heading">Have a story or skill to share?</h2>
+      <p>We publish a small number of guest articles each year from hikers with genuine expertise, from search-and-rescue volunteers to long-distance walkers. Read our <a href="/write-for-us">contributor guidelines</a> to see what we look for, or <a href="/contact">get in touch with the editorial team</a>. Unsure about a term in one of our posts? The <a href="/glossary">hiking glossary</a> explains everything from cairns to contour intervals, and our <a href="/faq">frequently asked questions</a> cover how we research and update articles.</p>
+    </section>
+  </div>
+</main>
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div><h2>TrailNest</h2><p>Free, field-tested hiking guides and outdoor skills articles written by people who actually walk the trails.</p></div>
-      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/blog">Blog</a></li><li><a href="/faq">FAQ</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/regions">Hiking Regions</a></li><li><a href="/blog">Blog</a></li><li><a href="/gear">Gear Guide</a></li><li><a href="/glossary">Hiking Glossary</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="/events">Trail Days &amp; Events</a></li><li><a href="/write-for-us">Write for Us</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li><li><a href="/photo-credits">Photo Credits</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
     </div>
     <p class="copyright">&copy; 2026 TrailNest. All rights reserved.</p>

@@ -4,12 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact TrailNest | Trail Reports &amp; Questions</title>
-  <link rel="canonical" href="https://seo-test-2.vercel.app/contact">
+  <link rel="canonical" href="https://seo-test-2-two.vercel.app/contact">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact TrailNest">
-  <meta property="og:url" content="https://seo-test-2.vercel.app/contact">
+  <meta property="og:url" content="https://seo-test-2-two.vercel.app/contact">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact TrailNest",
+    "url": "https://seo-test-2-two.vercel.app/contact",
+    "publisher": {
+      "@type": "Organization",
+      "name": "TrailNest",
+      "address": {
+        "@type": "PostalAddress",
+        "postOfficeBoxNumber": "4821",
+        "addressLocality": "Boulder",
+        "addressRegion": "CO",
+        "postalCode": "80306",
+        "addressCountry": "US"
+      }
+    }
+  }
+  </script>
 </head>
 <body>
 <header class="site-header">
@@ -19,57 +40,175 @@
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/trails">Trail Guides</a></li>
+        <li><a href="/regions">Regions</a></li>
         <li><a href="/blog">Blog</a></li>
+        <li><a href="/gear">Gear</a></li>
         <li><a href="/about">About</a></li>
-        <li><a href="/faq">FAQ</a></li>
         <li><a href="/contact" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
-
-<div class="page-header">
+<div class="page-header with-photo" style="background-image:url('/images/photos/leave-no-trace-trail.jpg')">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / Contact</nav>
-    <h1>Contact Us</h1>
-    <p>Send us a trail report, a correction or a question. We read every message.</p>
+    <h1>Contact TrailNest</h1>
+    <p>Trail reports, corrections, questions and ideas. We read every message, and trail reports go straight to our route checkers.</p>
   </div>
 </div>
 
 <main>
   <div class="container">
-    <section>
-      <h2>Send a Message</h2>
-      <p>Spotted a fallen tree, a closed bridge or an outdated parking fee in one of our guides? Let us know and we will verify it on our next visit. Please include the trail name and the date you hiked it.</p>
-      <form action="#" method="post" onsubmit="alert('Thanks! This is a demo form.'); return false;">
-        <input type="text" name="name" placeholder="Your name">
-        <input type="email" name="email" placeholder="Email address">
-        <select name="topic">
-          <option>Trail report or correction</option>
-          <option>General question</option>
-          <option>Write for TrailNest</option>
-        </select>
-        <textarea name="message" rows="6" placeholder="Your message"></textarea>
-        <button type="submit">Send message</button>
-      </form>
-    </section>
+    <div class="layout">
+      <div>
+        <section>
+          <h2>Send a Message</h2>
+          <p>Spotted a fallen tree, a closed bridge or an outdated parking fee in one of our guides? Let us know and we will verify it on our next visit. Please include the trail name and the date you hiked it. For general questions, check the <a href="/faq">hiking FAQ</a> first; the answer may already be there.</p>
+          <form action="#" method="post" onsubmit="alert('Thanks! This is a demo form.'); return false;">
+            <input type="text" name="name" placeholder="Your name">
+            <input type="email" name="email" placeholder="Email address">
+            <select name="topic">
+              <option>Trail report or correction</option>
+              <option>General question</option>
+              <option>Write for TrailNest</option>
+              <option>Volunteer trail days</option>
+              <option>Press or partnership enquiry</option>
+            </select>
+            <input type="text" name="trail" placeholder="Trail name (if relevant)">
+            <input type="date" name="hiked_on" placeholder="Date hiked">
+            <textarea name="message" rows="7" placeholder="Your message"></textarea>
+            <button type="submit">Send message</button>
+          </form>
+        </section>
 
-    <section>
-      <h2>Other Ways to Reach Us</h2>
-      <p>We are a remote team, so we do not have a public office. Our mailing address for printed trail maps and letters is listed below.</p>
-      <p>TrailNest<br>PO Box 4821<br>Boulder, CO 80306<br>United States</p>
-      <p>You can also find our meeting point for volunteer trail days on <a href="https://maps.example.invalid/trailnest-meetup">this map</a>.</p>
-      <p>For urgent safety issues on public land, always contact the relevant land manager or ranger station directly rather than emailing us.</p>
-    </section>
+        <section>
+          <h2>What to Include in a Trail Report</h2>
+          <p>The most useful reports are specific. A note that says "the trail was bad" is hard to act on; a note that says "the second footbridge after the Cascade Falls trailhead has a broken handrail, 2.1 km in" lets us check it quickly and warn other hikers accurately. When you write in, try to include:</p>
+          <ul class="checklist">
+            <li>The trail name and, if you can, a link to our guide</li>
+            <li>The date you hiked, and the time of day if conditions were changing</li>
+            <li>Where on the route the issue is: distance from the trailhead, nearest junction or landmark</li>
+            <li>What you saw: closure signs, fallen trees, washouts, high water, ice, damaged signs</li>
+            <li>Whether the issue was passable and how (detour, wading, scrambling)</li>
+            <li>Photos, if you have them; we may ask permission to use them with credit</li>
+            <li>Any changes to parking, fees or permit rules posted at the trailhead</li>
+          </ul>
+          <div class="callout">
+            <p><strong>Safety first:</strong> for urgent safety issues on public land, such as an injured hiker, a wildfire or a dangerous structure, contact emergency services or the relevant land manager or ranger station directly. We are a small remote team and cannot respond to emergencies.</p>
+          </div>
+        </section>
+
+        <figure>
+          <img src="/images/photos/cascade-footbridge.jpg" alt="Wooden footbridge with rusty railings over a forest gorge, the kind of detail readers report" width="1280" height="910">
+          <figcaption>Reader reports about bridges and handrails, like this one on the Cascade Falls Trail, are among the most valuable we receive.</figcaption>
+        </figure>
+
+        <section>
+          <h2>How Quickly We Respond</h2>
+          <p>We are a part-time team spread across several time zones, so please be patient. These are typical response times, not guarantees:</p>
+          <table>
+            <thead>
+              <tr><th>Message type</th><th>Typical reply</th><th>What happens next</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Trail report or correction</td><td>2–4 days</td><td>Flagged to a route checker; safety notes added to the guide within a week once verified</td></tr>
+              <tr><td>General question</td><td>3–7 days</td><td>Answered by email; common questions may be added to the FAQ</td></tr>
+              <tr><td>Contributor pitch</td><td>2–3 weeks</td><td>Reviewed by the editor-in-chief against our <a href="/write-for-us">contributor guidelines</a></td></tr>
+              <tr><td>Volunteer enquiry</td><td>1 week</td><td>Added to the mailing list for the next trail day in your region</td></tr>
+              <tr><td>Press or partnership</td><td>1–2 weeks</td><td>Answered by Maya Okafor or Sam Whitfield</td></tr>
+            </tbody>
+          </table>
+          <p>If you have not heard back after two weeks, it is fine to send a short follow-up. Occasionally messages end up in a spam folder on either side.</p>
+        </section>
+
+        <section>
+          <h2>Press and Partnerships</h2>
+          <p>Journalists and researchers are welcome to contact us about trail conditions, hiking safety or our research methods. Our team includes a Wilderness First Responder, a navigation instructor and a winter skills specialist, and we are happy to explain how we approach topics like heat safety or route-finding.</p>
+          <p>We do work with land managers, trail crews and non-profit conservation groups on volunteer days and trail information. What we do not do is sponsorships of any kind. We do not accept paid placements, sponsored articles, free gear, discounted trips or affiliate arrangements, and we do not run advertising. If your enquiry involves any of those, we will politely decline. Our <a href="/about">about page</a> explains why independence matters so much to us.</p>
+        </section>
+
+        <section>
+          <h2>Volunteer With Us</h2>
+          <p>Our volunteer trail days pair readers with experienced crew leaders to repair drainage, rebuild steps and clear brush on routes we cover. No experience is needed and tools are provided. Upcoming dates are listed on the <a href="/events">events page</a>; select "Volunteer trail days" in the form above to join the mailing list for your region.</p>
+          <p>You can also find our meeting point for volunteer trail days on <a href="https://maps.example.invalid/trailnest-meetup">this map</a>.</p>
+        </section>
+
+        <section>
+          <h2>Mailing Address</h2>
+          <p>We are a remote team, so we do not have a public office and cannot accept visitors. Our mailing address for printed trail maps, letters and the occasional postcard from a summit is:</p>
+          <p>TrailNest<br>PO Box 4821<br>Boulder, CO 80306<br>United States</p>
+          <p>Please do not send gear or products for review; anything unsolicited will be donated to a local outdoor youth programme.</p>
+        </section>
+
+        <section>
+          <h2>Common Questions About Contacting Us</h2>
+          <details>
+            <summary>Will you publish my name with my trail report?</summary>
+            <p>Only if you ask us to. By default we credit reports as "a reader" in a guide's update notes. See our <a href="/privacy-policy">privacy policy</a> for how we handle messages.</p>
+          </details>
+          <details>
+            <summary>Can you recommend a trail for my group?</summary>
+            <p>We cannot plan individual trips, but our <a href="/trails">trail guides</a> include difficulty, distance, gain and dog policies, and our <a href="/regions">region pages</a> explain the best seasons.</p>
+          </details>
+          <details>
+            <summary>Can I use TrailNest photos or text?</summary>
+            <p>Please ask first. Many of our photographs come from other photographers and are credited on the <a href="/photo-credits">photo credits page</a>; reuse terms vary. Our <a href="/terms">terms of use</a> cover text.</p>
+          </details>
+          <details>
+            <summary>I found a mistake in an article, not a trail guide.</summary>
+            <p>Thank you. Choose "Trail report or correction" in the form and include the article link. The author will review it.</p>
+          </details>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <div class="box">
+          <h2>Before you write</h2>
+          <ul>
+            <li><a href="/faq">Read the FAQ</a></li>
+            <li><a href="/trails">Check the trail guide</a></li>
+            <li><a href="/write-for-us">Contributor guidelines</a></li>
+          </ul>
+        </div>
+        <div class="box">
+          <h2>On this page</h2>
+          <ul>
+            <li>Send a message</li>
+            <li>Trail report checklist</li>
+            <li>Response times</li>
+            <li>Press and partnerships</li>
+            <li>Volunteering</li>
+            <li>Mailing address</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h2>Emergencies</h2>
+          <p>Call emergency services or the local ranger station. Do not email TrailNest about emergencies.</p>
+        </div>
+      </aside>
+    </div>
   </div>
-</main>
 
+  <section class="band dark">
+    <div class="container">
+      <div class="split">
+        <img src="/images/photos/trail-volunteers.jpg" alt="Volunteer in a hard hat carrying a bucket on a trail repair day" width="1280" height="853" loading="lazy">
+        <div>
+          <h2>Prefer to Help in Person?</h2>
+          <p>Join a crew for a day of trail repair. It is the fastest way to meet the TrailNest team and other readers, and the work makes a real difference to the routes we all enjoy.</p>
+          <p><a href="/events">See upcoming volunteer days</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div><h2>TrailNest</h2><p>Free, field-tested hiking guides and outdoor skills articles written by people who actually walk the trails.</p></div>
-      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/blog">Blog</a></li><li><a href="/faq">FAQ</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/regions">Hiking Regions</a></li><li><a href="/blog">Blog</a></li><li><a href="/gear">Gear Guide</a></li><li><a href="/glossary">Hiking Glossary</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="/events">Trail Days &amp; Events</a></li><li><a href="/write-for-us">Write for Us</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li><li><a href="/photo-credits">Photo Credits</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
     </div>
     <p class="copyright">&copy; 2026 TrailNest. All rights reserved.</p>

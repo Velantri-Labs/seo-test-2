@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
-  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3e0"/><stop offset="1" stop-color="#e9f6f2"/></linearGradient></defs>
-  <rect width="1200" height="675" fill="url(#s)"/>
-  <circle cx="900" cy="170" r="70" fill="#fff1b8" opacity="0.9"/>
-  <path d="M0 430 L180 250 L330 380 L520 180 L720 400 L900 260 L1200 450 L1200 675 L0 675Z" fill="#4f7d6c"/>
-  <path d="M0 520 L220 400 L420 500 L640 360 L860 500 L1060 420 L1200 480 L1200 675 L0 675Z" fill="#2c5a46"/>
-  <rect x="600" y="360" width="40" height="315" fill="#cfe8f5" opacity="0.85"/><path d="M40 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M110 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M180 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M250 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M320 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M390 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M460 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M530 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M600 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M670 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M740 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M810 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M880 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M950 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M1020 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M1090 600 l18 -60 l18 60z" fill="#1f3f27"/><path d="M1160 600 l18 -60 l18 60z" fill="#1f3f27"/>
-</svg>

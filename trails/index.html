@@ -5,13 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hiking Trail Guides: Routes, Maps &amp; Difficulty | TrailNest</title>
   <meta name="description" content="TrailNest publishes free, field-tested hiking trail guides, gear advice and outdoor skills articles for beginner and experienced hikers.">
-  <link rel="canonical" href="https://seo-test-2.vercel.app/trails">
+  <link rel="canonical" href="https://seo-test-2-two.vercel.app/trails">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hiking Trail Guides | TrailNest">
-  <meta property="og:url" content="https://seo-test-2.vercel.app/trails">
-  <meta property="og:image" content="https://seo-test-2.vercel.app/images/blue-ridge-loop.svg">
+  <meta property="og:description" content="Ten field-tested hiking trail guides across four regions, with distance, elevation, difficulty and seasonal advice.">
+  <meta property="og:url" content="https://seo-test-2-two.vercel.app/trails">
+  <meta property="og:image" content="https://seo-test-2-two.vercel.app/images/photos/hero-mountain-trail.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://seo-test-2-two.vercel.app/trails#page",
+        "name": "Hiking Trail Guides",
+        "url": "https://seo-test-2-two.vercel.app/trails",
+        "description": "Field-tested hiking trail guides across the Appalachian Highlands, Pacific Northwest, Mountain West and Desert Southwest.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "TrailNest",
+          "url": "https://seo-test-2-two.vercel.app/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://seo-test-2-two.vercel.app/"},
+          {"@type": "ListItem", "position": 2, "name": "Trail Guides", "item": "https://seo-test-2-two.vercel.app/trails"}
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <header class="site-header">
@@ -21,30 +49,54 @@
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/trails" aria-current="page">Trail Guides</a></li>
+        <li><a href="/regions">Regions</a></li>
         <li><a href="/blog">Blog</a></li>
+        <li><a href="/gear">Gear</a></li>
         <li><a href="/about">About</a></li>
-        <li><a href="/faq">FAQ</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
-
-<div class="page-header">
+<div class="page-header with-photo" style="background-image:url('/images/photos/hero-mountain-trail.jpg')">
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / Trail Guides</nav>
     <h2>Trail Guides</h2>
-    <p>Detailed, field-tested route descriptions with distance, elevation, water sources and seasonal hazards.</p>
+    <p>Detailed, field-tested route descriptions with distance, elevation, water sources and seasonal hazards, organised by region so you can find your next hike quickly.</p>
   </div>
 </div>
 
 <main>
   <div class="container">
     <section>
-      <p>Every guide below has been walked by our team at least twice, in different seasons. Use the difficulty tags to find a route that matches your fitness and experience, then read the full guide for parking, permits and turn-by-turn directions.</p>
+      <p>Every guide on this page has been walked by our team at least twice, in different seasons, before we publish it. We record distances with two GPS units, note every junction and water source, and photograph the tricky bits so you know what to expect. Use the difficulty tags to find a route that matches your fitness and experience, then open the full guide for parking, permits and turn-by-turn directions. If you are not sure where to start, browse by area on our <a href="/regions">hiking regions overview</a> or read the <a href="/blog/beginner-hiking-checklist">beginner hiking checklist</a> first.</p>
+      <div class="stats">
+        <div class="stat"><strong>10</strong> published trail guides</div>
+        <div class="stat"><strong>4</strong> hiking regions</div>
+        <div class="stat"><strong>118 km</strong> of mapped trail</div>
+        <div class="stat"><strong>2&times;</strong> walked before publishing</div>
+      </div>
+      <div class="toc">
+        <strong>On this page</strong>
+        <ol>
+          <li><a href="#appalachian">Appalachian Highlands trails</a></li>
+          <li><a href="#pnw">Pacific Northwest trails</a></li>
+          <li><a href="#mountain-west">Mountain West trails</a></li>
+          <li><a href="#desert">Desert Southwest trails</a></li>
+          <li><a href="#compare">Compare all trails</a></li>
+          <li><a href="#difficulty">How we rate difficulty</a></li>
+          <li><a href="#seasons">Best trails by season</a></li>
+          <li><a href="#plan">Plan your hike</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="appalachian">
+      <h2>Appalachian Highlands</h2>
+      <p>Old, rounded mountains, deep hardwood forest and long ridgelines that glow in October. Trails here are rarely technical, but humidity and roots make the miles feel longer than they look. <a href="/regions/appalachian-highlands">Explore the Appalachian Highlands region guide</a>.</p>
       <div class="grid">
         <article class="card">
-          <img src="/images/blue-ridge-loop.svg" alt="Layered blue ridgelines on the Blue Ridge Loop" width="1200" height="675">
+          <img src="/images/photos/blue-ridge-overlook.jpg" alt="Red sunrise over layered blue ridges seen from the Blue Ridge Loop" width="1280" height="853">
           <div class="card-body">
             <span class="tag">Moderate</span><span class="tag">14.2 km</span><span class="tag">610 m gain</span>
             <h3><a href="/trails/blue-ridge-loop">Blue Ridge Loop</a></h3>
@@ -52,7 +104,30 @@
           </div>
         </article>
         <article class="card">
-          <img src="/images/cascade-falls.svg" alt="Cascade Falls dropping through green forest" width="1200" height="675">
+          <img src="/images/photos/misty-hollow-falls.jpg" alt="River cascading over boulders beneath rhododendron at Misty Hollow" width="1280" height="720" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Moderate</span><span class="tag">9.6 km</span><span class="tag">390 m gain</span>
+            <h3><a href="/trails/misty-hollow-falls">Misty Hollow Falls</a></h3>
+            <p>A cool, shaded walk up a boulder-strewn hollow to a tiered waterfall framed by rhododendron.</p>
+          </div>
+        </article>
+        <article class="card" onclick="location.href='/trails/sunset-ridge-trail'" style="cursor:pointer">
+          <img src="/images/photos/sunset-ridge.jpg" alt="Dusky mountain ridge under dramatic clouds at sunset" width="1280" height="961" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Moderate</span><span class="tag">10.9 km</span><span class="tag">520 m gain</span>
+            <h3>Sunset Ridge Trail</h3>
+            <p>A west-facing loop timed for golden hour, with open grassy balds and a gentle forest descent.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pnw">
+      <h2>Pacific Northwest</h2>
+      <p>Moss-draped old growth, powerful waterfalls, volcanic ridges and a wild coastline. Expect rain at any time of year and some of the most rewarding scenery we cover. <a href="/regions/pacific-northwest">Explore the Pacific Northwest region guide</a>.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/cascade-waterfall.jpg" alt="Wide waterfall framed by mossy trees at the end of the Cascade Falls Trail" width="1280" height="853" loading="lazy">
           <div class="card-body">
             <span class="tag">Easy</span><span class="tag">6.8 km</span><span class="tag">220 m gain</span>
             <h3><a href="/trails/cascade-falls">Cascade Falls Trail</a></h3>
@@ -60,15 +135,54 @@
           </div>
         </article>
         <article class="card">
-          <img src="/images/desert-canyon-rim.svg" alt="Red sandstone canyon walls" width="1200" height="675">
+          <img src="/images/photos/coastal-bluffs.jpg" alt="Long headland with cliffs and a curving beach on the Coastal Bluffs Path" width="1280" height="825" loading="lazy">
           <div class="card-body">
-            <span class="tag">Hard</span><span class="tag">19.5 km</span><span class="tag">940 m gain</span>
-            <h3><a href="/trails/desert-canyon-rim">Desert Canyon Rim</a></h3>
-            <p>An exposed, waterless rim walk above a deep sandstone canyon. Start before dawn.</p>
+            <span class="tag">Easy</span><span class="tag">8.4 km</span><span class="tag">150 m gain</span>
+            <h3><a href="/trails/coastal-bluffs-path">Coastal Bluffs Path</a></h3>
+            <p>Clifftop walking with sea stacks, hidden coves and grey whales in spring.</p>
           </div>
         </article>
         <article class="card">
-          <img src="/images/winter-camping.svg" alt="Snowy summit ridge of Mount Hollow" width="1200" height="675">
+          <img src="/images/photos/eagle-crest-ridge.jpg" alt="Narrow grassy ridge path on the Eagle Crest Traverse" width="1280" height="853" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Hard</span><span class="tag">17.8 km</span><span class="tag">1,120 m gain</span>
+            <h3><a href="/trails/eagle-crest-traverse">Eagle Crest Traverse</a></h3>
+            <p>A long, exposed ridge traverse between two trailheads for fit, experienced hikers.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="mountain-west">
+      <h2>Mountain West</h2>
+      <p>High-altitude lakes, aspen groves and granite domes, with thin air and fast-building afternoon storms. Start early and acclimatise if you are coming from sea level. <a href="/regions/mountain-west">Explore the Mountain West region guide</a>.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/pine-lake.jpg" alt="Calm mountain lake reflecting granite cliffs on the Pine Lake Circuit" width="1280" height="892" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Moderate</span><span class="tag">11.6 km</span><span class="tag">480 m gain</span>
+            <h3><a href="/trails/pine-lake-circuit">Pine Lake Circuit</a></h3>
+            <p>A classic subalpine loop around a mirror-calm lake below granite cliffs.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/aspen-meadow.jpg" alt="Golden aspen forest below distant peaks on the Aspen Meadow Loop" width="1280" height="720" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Easy</span><span class="tag">7.2 km</span><span class="tag">260 m gain</span>
+            <h3><a href="/trails/aspen-meadow-loop">Aspen Meadow Loop</a></h3>
+            <p>Gentle meadow walking with wildflowers in July and blazing gold aspens in late September.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/granite-dome.jpg" alt="Hiker resting on a granite ledge facing a huge granite dome" width="1280" height="753" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Hard</span><span class="tag">12.4 km</span><span class="tag">880 m gain</span>
+            <h3><a href="/trails/granite-dome-scramble">Granite Dome Scramble</a></h3>
+            <p>Steep slabs and a short class 3 scramble to a summit with a 360-degree view.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="/images/photos/rocky-mountains.jpg" alt="High alpine tundra with snowy peaks on the way to Mount Hollow" width="1280" height="853" loading="lazy">
           <div class="card-body">
             <span class="tag">Hard</span><span class="tag">22 km</span><span class="tag">1,350 m gain</span>
             <h3><a href="/trails/mount-hollow-summit">Mount Hollow Summit</a></h3>
@@ -78,28 +192,113 @@
       </div>
     </section>
 
-    <section>
-      <h3>Comparing Our Trails</h3>
+    <section id="desert">
+      <h2>Desert Southwest</h2>
+      <p>Slickrock, deep canyons and enormous skies. The scenery is unforgettable, but heat, sun and a lack of water make planning essential. <a href="/regions/desert-southwest">Explore the Desert Southwest region guide</a>.</p>
+      <div class="grid">
+        <article class="card">
+          <img src="/images/photos/desert-canyon.jpg" alt="Layered red canyon with a river far below the Desert Canyon Rim" width="1280" height="959" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Hard</span><span class="tag">19.5 km</span><span class="tag">940 m gain</span>
+            <h3><a href="/trails/desert-canyon-rim">Desert Canyon Rim</a></h3>
+            <p>An exposed, waterless rim walk above a deep sandstone canyon. Start before dawn.</p>
+          </div>
+        </article>
+      </div>
+      <div class="callout">
+        <p>Heading into the desert for the first time? Read <a href="/blog/hiking-in-hot-weather">heat safety on the trail</a> before you go &mdash; it covers hydration, timing and the early signs of heat exhaustion.</p>
+      </div>
+    </section>
+
+    <section id="compare">
+      <h2>Compare All Trails</h2>
+      <p>All figures are for the full route as described in each guide. Times are moving times for a reasonably fit hiker and do not include long breaks.</p>
       <table>
-        <thead><tr><th>Trail</th><th>Distance</th><th>Elevation gain</th><th>Difficulty</th><th>Dogs</th></tr></thead>
+        <thead><tr><th>Trail</th><th>Region</th><th>Distance</th><th>Elevation gain</th><th>Time</th><th>Type</th><th>Difficulty</th><th>Dogs</th></tr></thead>
         <tbody>
-          <tr><td>Blue Ridge Loop</td><td>14.2 km</td><td>610 m</td><td>Moderate</td><td>On leash</td></tr>
-          <tr><td>Cascade Falls Trail</td><td>6.8 km</td><td>220 m</td><td>Easy</td><td>On leash</td></tr>
-          <tr><td>Desert Canyon Rim</td><td>19.5 km</td><td>940 m</td><td>Hard</td><td>Not recommended</td></tr>
-          <tr><td>Mount Hollow Summit</td><td>22 km</td><td>1,350 m</td><td>Hard</td><td>No</td></tr>
+          <tr><td>Blue Ridge Loop</td><td>Appalachian Highlands</td><td>14.2 km</td><td>610 m</td><td>4&ndash;6 h</td><td>Loop</td><td>Moderate</td><td>On leash</td></tr>
+          <tr><td>Misty Hollow Falls</td><td>Appalachian Highlands</td><td>9.6 km</td><td>390 m</td><td>3&ndash;4 h</td><td>Out &amp; back</td><td>Moderate</td><td>On leash</td></tr>
+          <tr><td>Sunset Ridge Trail</td><td>Appalachian Highlands</td><td>10.9 km</td><td>520 m</td><td>3.5&ndash;4.5 h</td><td>Loop</td><td>Moderate</td><td>On leash</td></tr>
+          <tr><td>Cascade Falls Trail</td><td>Pacific Northwest</td><td>6.8 km</td><td>220 m</td><td>2&ndash;3 h</td><td>Out &amp; back</td><td>Easy</td><td>On leash</td></tr>
+          <tr><td>Coastal Bluffs Path</td><td>Pacific Northwest</td><td>8.4 km</td><td>150 m</td><td>2.5&ndash;3.5 h</td><td>Out &amp; back</td><td>Easy</td><td>On leash</td></tr>
+          <tr><td>Eagle Crest Traverse</td><td>Pacific Northwest</td><td>17.8 km</td><td>1,120 m</td><td>7&ndash;8 h</td><td>Point to point</td><td>Hard</td><td>No</td></tr>
+          <tr><td>Pine Lake Circuit</td><td>Mountain West</td><td>11.6 km</td><td>480 m</td><td>4&ndash;5 h</td><td>Loop</td><td>Moderate</td><td>On leash</td></tr>
+          <tr><td>Aspen Meadow Loop</td><td>Mountain West</td><td>7.2 km</td><td>260 m</td><td>2&ndash;3 h</td><td>Loop</td><td>Easy</td><td>On leash</td></tr>
+          <tr><td>Granite Dome Scramble</td><td>Mountain West</td><td>12.4 km</td><td>880 m</td><td>6&ndash;7 h</td><td>Out &amp; back</td><td>Hard</td><td>No</td></tr>
+          <tr><td>Mount Hollow Summit</td><td>Mountain West</td><td>22 km</td><td>1,350 m</td><td>8&ndash;10 h</td><td>Out &amp; back</td><td>Hard</td><td>No</td></tr>
+          <tr><td>Desert Canyon Rim</td><td>Desert Southwest</td><td>19.5 km</td><td>940 m</td><td>7&ndash;9 h</td><td>Point to point</td><td>Hard</td><td>Not recommended</td></tr>
         </tbody>
       </table>
-      <p>New to hiking? Start with an Easy trail and read our <a href="/blog/beginner-hiking-checklist">beginner hiking checklist</a> before you go.</p>
+      <p>New to hiking? Start with an Easy trail and read our <a href="/blog/beginner-hiking-checklist">beginner hiking checklist</a> before you go. Unfamiliar with a term in the table? Our <a href="/glossary">A&ndash;Z hiking glossary</a> explains everything from "cairn" to "point to point".</p>
+    </section>
+  </div>
+
+  <div class="band" id="difficulty">
+    <div class="container">
+      <h2>How We Rate Difficulty</h2>
+      <p>Difficulty ratings are notoriously inconsistent between guidebooks, so we use a simple, published formula and then adjust it based on what our route checkers actually experienced. Aiko Tanaka, who leads our route checking, signs off every rating before a guide goes live.</p>
+      <div class="split">
+        <div>
+          <h3>Easy</h3>
+          <p>Under 10 km with less than 300 m of climbing, on a clear, well-maintained path. Suitable for families, new hikers and anyone wanting a relaxed half day. No navigation skills needed beyond following signs.</p>
+          <h3>Moderate</h3>
+          <p>Roughly 9&ndash;15 km with 300&ndash;700 m of climbing. Expect sustained hills, some rocky or rooty footing and at least one junction where a map helps. You should be comfortable walking for four to six hours.</p>
+          <h3>Hard</h3>
+          <p>Over 12 km or more than 800 m of gain, often with exposure, scrambling, faint route-finding or no water. Only for experienced hikers who carry navigation tools and know when to turn around.</p>
+        </div>
+        <figure>
+          <img src="/images/photos/topographic-map.jpg" alt="Hand holding a baseplate compass over a topographic map while planning a route" width="1280" height="852" loading="lazy">
+          <figcaption>We measure every route with GPS and check it against the topographic map before assigning a rating.</figcaption>
+        </figure>
+      </div>
+      <p>We bump a rating up one level for significant exposure, sustained altitude above 3,000 m or long sections without shade or water. Weather can change any rating on the day: an Easy trail in ice is not Easy. Learn the map-reading basics in <a href="/blog/how-to-read-a-topographic-map">how to read a topographic map</a>.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <section id="seasons">
+      <h2>Best Trails by Season</h2>
+      <p>Conditions vary year to year, but these are the months when our team most enjoys each route.</p>
+      <h3>Spring (March&ndash;May)</h3>
+      <p>Waterfalls are at full power with snowmelt, which makes the <a href="/trails/cascade-falls">Cascade Falls Trail</a> and <a href="/trails/misty-hollow-falls">Misty Hollow Falls</a> spectacular. Spring is also prime time for the <a href="/trails/desert-canyon-rim">Desert Canyon Rim</a>, before summer heat makes it dangerous.</p>
+      <h3>Summer (June&ndash;August)</h3>
+      <p>Head high and head north. The <a href="/trails/pine-lake-circuit">Pine Lake Circuit</a> and <a href="/trails/aspen-meadow-loop">Aspen Meadow Loop</a> are cool and green, while the <a href="/trails/coastal-bluffs-path">Coastal Bluffs Path</a> catches a sea breeze. Start early to beat afternoon thunderstorms.</p>
+      <h3>Autumn (September&ndash;November)</h3>
+      <p>Foliage season. The <a href="/trails/blue-ridge-loop">Blue Ridge Loop</a> is at its best in mid-October, and the aspens turn gold in late September. Autumn's stable weather is also the best window for the <a href="/trails/eagle-crest-traverse">Eagle Crest Traverse</a> and <a href="/trails/granite-dome-scramble">Granite Dome Scramble</a>.</p>
+      <h3>Winter (December&ndash;February)</h3>
+      <p>Low-elevation routes stay accessible with traction devices. Pack extra layers and read our guide to <a href="/blog/layering-for-cold-weather">layering for cold-weather hikes</a> before heading out.</p>
+    </section>
+
+    <section id="plan">
+      <h2>Plan Your Hike</h2>
+      <p>A few minutes of preparation prevents most of the problems we hear about from readers. Work through this list before every trip, whether it is a two-hour stroll or a full day in the mountains.</p>
+      <ul class="checklist">
+        <li>Read the full trail guide, including parking, permit and seasonal notes.</li>
+        <li>Check the forecast for both the trailhead and the high point at <a href="https://www.weather.gov/" rel="noopener">weather.gov</a>.</li>
+        <li>Tell someone your route and the time you expect to be back.</li>
+        <li>Pack the ten essentials &mdash; see our <a href="/gear">gear guide</a> for what to carry each season.</li>
+        <li>Carry more water than you think you need, especially on Hard routes.</li>
+        <li>Download an offline map or carry a paper map and compass.</li>
+        <li>Pack a small first aid kit and know how to use it &mdash; start with <a href="/blog/trail-first-aid-basics">trail first aid basics</a>.</li>
+        <li>Bringing a dog? Read <a href="/blog/post4">hiking with dogs</a> and check each trail's dog policy.</li>
+        <li>Follow the <a href="/blog/leave-no-trace-principles">Leave No Trace principles</a> and pack out everything you bring in.</li>
+        <li>Set a turnaround time and stick to it.</li>
+      </ul>
+      <div class="quote">
+        "The best trail guide in the world cannot read the sky for you. Use our guides to plan, then trust your own judgement on the day."
+        <cite>&mdash; Sam Whitfield, co-founder, routes &amp; training</cite>
+      </div>
+      <p>Spotted a change on one of our trails, such as a closed bridge or a new parking fee? <a href="/contact">Tell our route team</a> and we will check it on our next visit. Questions about how we research routes are answered in the <a href="/faq">TrailNest FAQ</a>, and you can join us on a <a href="/events">volunteer trail day</a> to help maintain the paths you love.</p>
     </section>
   </div>
 </main>
-
 <footer class="site-footer">
   <div class="container">
     <div class="cols">
       <div><h2>TrailNest</h2><p>Free, field-tested hiking guides and outdoor skills articles written by people who actually walk the trails.</p></div>
-      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/blog">Blog</a></li><li><a href="/faq">FAQ</a></li></ul></div>
-      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li></ul></div>
+      <div><h2>Explore</h2><ul><li><a href="/trails">Trail Guides</a></li><li><a href="/regions">Hiking Regions</a></li><li><a href="/blog">Blog</a></li><li><a href="/gear">Gear Guide</a></li><li><a href="/glossary">Hiking Glossary</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="/events">Trail Days &amp; Events</a></li><li><a href="/write-for-us">Write for Us</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+      <div><h2>Company</h2><ul><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/contact">Contact</a></li><li><a href="/photo-credits">Photo Credits</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
     </div>
     <p class="copyright">&copy; 2026 TrailNest. All rights reserved.</p>

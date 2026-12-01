@@ -16,4 +16,4 @@ npx serve .
 3. Framework preset: **Other**. Leave build command and output directory empty.
 4. Deploy.
 
-If your production domain is not `https://seo-test-2.vercel.app`, find/replace that string in all `.html`, `sitemap.xml` and `robots.txt` files.
+If your production domain is not `https://seo-test-2-two.vercel.app`, find/replace that string in all `.html`, `sitemap.xml` and `robots.txt` files.
