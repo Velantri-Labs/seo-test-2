@@ -1,0 +1,4 @@
+# Answer key stays local so the SEO platform can't read it from the repo
+SEO-ISSUES.md
+.vercel
+node_modules
